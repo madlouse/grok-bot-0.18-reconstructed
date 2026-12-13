@@ -1,0 +1,36 @@
+id: grok-bot-018-collaboration-research
+name: grok-bot-018-collaboration-research
+topology: git_versioned
+artifact_kind: code
+publication_policy: private_continuity
+default_base_ref: origin/main
+north_star:
+  charter_path: null
+  spec_paths: []
+  roadmap_path: null
+tracker:
+  provider: github
+  target: null
+governance:
+  fast_verify_cmd: null
+  closeout_verify_cmd: null
+  verify_timeout_sec: 300
+  t3_review_policy: heterogeneous_or_human
+  critical_paths:
+    - .project.yaml
+    - AGENTS.md
+    - CLAUDE.md
+    - GEMINI.md
+    - .cursorrules
+    - .gitattributes
+    - .github/**
+  forbidden_paths:
+    - .env
+    - .env.*
+    - "*.pem"
+    - "*.key"
+    - node_modules/**
+    - .private/**
+  env_passthrough_globs: []
+knowledge_rel_path: knowledge
+trusted_signers: []
